@@ -2,6 +2,7 @@
 
 <img width="811" height="380" alt="520849362-d0e73d19-409e-4aa5-950c-1427e361b5c8" src="https://github.com/user-attachments/assets/d7b3cdef-e70e-4fd4-b60d-ea5e57d8267f" />
 
+
 - Download [Reshade](https://reshade.me/), open it, and select the game's exe.
 - Select the correct API (check the `system requirements` section of PC Gaming Wiki).
 - Check `Reshade_HDR_shaders` by Lilium. Then finish installation.
