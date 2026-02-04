@@ -1,0 +1,1 @@
+Fixes for the common HDR issues.
