@@ -27,6 +27,17 @@ Video Guide:
 
 [![Youtube Video](https://github.com/user-attachments/assets/e2ef2b4b-ecdc-4082-8e4e-449a86718b79)](https://youtu.be/_nHWLpc7E8I?t=295)
 
+# Screen brightness (paperwhite) control
+
+- Download [Reshade](https://reshade.me/), open it, and select the game's exe.
+- Select the correct API (check the `system requirements` section of PC Gaming Wiki).
+- Check `Reshade_HDR_shaders` by Lilium. Then finish installation.
+- Open the Reshade menu in-game and enable `Lilium's HDR Brightness adjustment`.
+- Here you have two options:
+  - `Linear gain` scales the brightness of the entire image, just like your display backlight/OLED pixel brightness controls in SDR
+  - `HLG gain` scales only midtones and highlights
+- Adjust to your liking.
+
 # Exclusive Fullscreen / NVAPI fix
 
 - Download [Reshade WITH ADD-ON SUPPORT](https://reshade.me/), open it, and select the game's exe.
