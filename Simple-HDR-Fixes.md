@@ -1,5 +1,7 @@
 # Gamma mismatch fix
 
+![gamma_comparison](https://github.com/user-attachments/assets/3329432f-753f-4a4a-9958-ef9ee08fcd0d)
+
 - Download [Reshade](https://reshade.me/), open it, and select the game's exe.
 - Select the correct API (check the `system requirements` section of PC Gaming Wiki).
 - Check `Reshade_HDR_shaders` by Lilium. Then finish installation.
