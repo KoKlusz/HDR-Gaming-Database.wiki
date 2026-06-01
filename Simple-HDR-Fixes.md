@@ -43,7 +43,7 @@ Video Guide:
 - Download [Reshade WITH ADD-ON SUPPORT](https://reshade.me/), open it, and select the game's exe.
 - Select the correct API (check the `system requirements` section of PC Gaming Wiki).
 - You don't need to download any shaders if you don't want to, you can select `uncheck all`
-- Download the latest version of the pmnoxx's [Display Commander Reshade add-on](https://github.com/pmnoxx/display-commander/releases/tag/latest_build)
+- Download the latest version of the pmnoxx's [Display Commander Reshade add-on](https://github.com/pmnoxx/display-commander/releases)
 - Put it in the same folder as the Reshade installation (usually next to the game .exe)
 - Add-on should automatically upgrade Exclusive Fullscreen to Borderless Windowed Fullscreen and resolve any issues with NVAPI in the games affected by it.
 
